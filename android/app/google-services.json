@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "196436131477",
+    "project_id": "plannificateur-c1ff5",
+    "storage_bucket": "plannificateur-c1ff5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196436131477:android:30fdde32f9863dc6eae59c",
+        "android_client_info": {
+          "package_name": "com.example.plannificateur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2xooDr-Y2JQiUBMOSxevOWa82RTlLkd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
